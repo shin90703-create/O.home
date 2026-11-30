@@ -67,6 +67,9 @@ function leaveMissionResult() {
 `;
   const live = "state.session&&['active','waiting'].includes(state.session.status)";
   const edits = [
+    ["각 생존자의 행동을 지정하고 턴 판정","두 사람의 행동이 정해지면 턴이 진행돼."],
+    ["다른 캐릭터의 선택을 기다리는 중.<br>상단 캐릭터 선택에서 동료로 전환해 행동을 선택해 줘.","동료의 행동을 기다리는 중."],
+    [" 상단에서 다른 캐릭터로 전환하면 초대를 수락할 수 있어.",""],
     ['function refreshIfNeeded(){if('+live+')',helpers+'function refreshIfNeeded(){if(missionInProgress())'],
     ['state.active=slot;ui.profileId=slot;', `if (state.session?.kind === 'solo') {
       state.soloMissions ||= {};
